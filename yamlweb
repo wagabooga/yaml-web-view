@@ -1,0 +1,6 @@
+#!/bin/sh
+# Starts the agent-os status page at http://localhost:4747.
+# Press Ctrl+C to stop it. A copy of this file lives at
+# /opt/homebrew/bin/yamlweb, a folder the terminal already searches, so
+# typing yamlweb in any folder runs it.
+exec node /Users/home/code/yaml-web-view/server.js

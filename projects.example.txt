@@ -1,0 +1,4 @@
+# Copy this file to projects.txt and list one project folder per line.
+# Lines starting with # are ignored. The page reads projects.txt on every load.
+#
+# /Users/home/code/project-name

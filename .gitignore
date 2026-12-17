@@ -1,0 +1,6 @@
+.DS_Store
+
+# These stay on this machine: the real project list (see projects.example.txt)
+# and the decision record the page was built from.
+projects.txt
+docs/grill/
